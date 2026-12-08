@@ -1,6 +1,7 @@
 """Pure-Python baseline utilities; NO blockchain integration or cryptographic guarantees."""
 import hashlib
 
+
 def conway_step(live_cells):
     counts = {}
     for x, y in live_cells:
