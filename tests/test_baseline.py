@@ -1,5 +1,7 @@
 import unittest
-from src.engine import conway_step, state_hash, emission_limit
+
+from src.engine import conway_step, emission_limit, state_hash
+
 
 class RealityBaselineTests(unittest.TestCase):
     def test_still_life(self):

@@ -1,6 +1,13 @@
-import unittest
-from src.pqc import ml_kem_768_encapsulate, ml_dsa_65_verify, FIPS_203_ML_KEM_768_OID, FIPS_204_ML_DSA_65_OID
 import hashlib
+import unittest
+
+from src.pqc import (
+    FIPS_203_ML_KEM_768_OID,
+    FIPS_204_ML_DSA_65_OID,
+    ml_dsa_65_verify,
+    ml_kem_768_encapsulate,
+)
+
 
 class NISTPQCStandardTests(unittest.TestCase):
     def test_fips_oids(self):

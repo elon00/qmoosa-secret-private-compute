@@ -1,6 +1,7 @@
 """Secret Network Confidential Smart Contract Engine."""
 import hashlib
 
+
 def create_viewing_key(account: str, entropy: str) -> str:
     return hashlib.sha256(f"viewing_key:{account}:{entropy}".encode()).hexdigest()
 
